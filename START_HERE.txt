@@ -1,0 +1,10 @@
+RabTech Task 04 Flutter project
+
+1. Extract this folder.
+2. Open the project root in VS Code.
+3. Run: flutter pub get
+4. Run: flutter analyze
+5. Run: flutter test
+6. Run: flutter run
+
+Perform the physical Android Airplane mode test in docs/DEVICE_TEST_MATRIX.md before marking the task complete in the RabTech portal.
